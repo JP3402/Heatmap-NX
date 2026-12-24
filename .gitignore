@@ -1,0 +1,28 @@
+# devkitPro / Switch build artifacts
+build/
+*.elf
+*.nro
+*.nacp
+*.nso
+*.npdm
+*.pfs0
+*.romfs
+*.map
+*.lst
+
+# Compiled C objects & dependencies
+*.o
+*.d
+*.a
+*.so
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cline / AI agent local logs or temp files
+.cline/
+*.bak
+*.tmp
