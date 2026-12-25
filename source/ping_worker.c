@@ -1,5 +1,6 @@
 #include "ping_worker.h"
 
+#include <fcntl.h>
 #include <arpa/inet.h>
 #include <errno.h>
 #include <math.h>
@@ -31,7 +32,14 @@ void ping_worker_exit(void) {
 }
 
 static bool probe_single_tcp_port(const struct in_addr *addr, uint16_t port, int timeout_ms, float *out_rtt_ms) {
-    int sock = socket(AF_INET, SOCK_STREAM | SOCK_NONBLOCK, 0);
+    int sock = socket(AF_INET, SOCK_STREAM, 0);
+if (sock >= 0) {
+    int flags = fcntl(sock, F_GETFL, 0);
+    if (flags >= 0) {
+        fcntl(sock, F_SETFL, flags | O_NONBLOCK);
+    }
+}
+
     if (sock < 0) {
         return false;
     }

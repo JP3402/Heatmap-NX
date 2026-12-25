@@ -1,3 +1,9 @@
+#include "grid_ui.h"
+#include "app_state.h"
+#include <stdint.h>
+#include <stdbool.h>
+#include <stdio.h>
+#include <string.h>
 
 /* Removed unused draw_rect_outline and draw_text to satisfy -Werror=unused-function */
 

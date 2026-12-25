@@ -1,6 +1,11 @@
 #include "wifi_sampler.h"
 
+#include <netinet/in.h>
+#include <sys/socket.h>
 #include <arpa/inet.h>
+#ifndef INET_ADDRSTRLEN
+#define INET_ADDRSTRLEN 16
+#endif
 #include <stdio.h>
 #include <string.h>
 #include <time.h>

@@ -3,6 +3,14 @@
 #include "app_state.h"
 #include <switch.h>
 
+#ifndef COL_TILE_NONE
+#define COL_TILE_NONE RGBA8_MAXALPHA(0x2A, 0x2E, 0x3B)  // Dark neutral slate
+#define COL_STRONG    RGBA8_MAXALPHA(0x2E, 0x9E, 0x4A)  // Green (>= -60 dBm)
+#define COL_FAIR      RGBA8_MAXALPHA(0xE6, 0xB8, 0x1E)  // Yellow / Amber (-61 to -70 dBm)
+#define COL_WEAK      RGBA8_MAXALPHA(0xF0, 0x78, 0x1E)  // Orange (-71 to -80 dBm)
+#define COL_DEAD      RGBA8_MAXALPHA(0xD6, 0x2E, 0x2E)  // Red (< -80 dBm)
+#endif
+
 typedef enum {
     UI_ACTION_NONE = 0,
     /* Setup actions */

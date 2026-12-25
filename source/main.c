@@ -9,6 +9,8 @@
 // Main program entrypoint
 int main(int argc, char* argv[])
 {
+    (void)argc;
+    (void)argv;
     // This example uses a text console, as a simple way to output text to the screen.
     // If you want to write a software-rendered graphics application,
     //   take a look at the graphics/simplegfx example, which uses the libnx Framebuffer API instead.
