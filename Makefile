@@ -45,7 +45,7 @@ INCLUDES	:=	include
 #ROMFS	:=	romfs
 
 APP_TITLE	:=	Wi-Fi Heatmap
-APP_AUTHOR	:=	wifi-heatmap
+APP_AUTHOR	:=	JP3402
 APP_VERSION	:=	1.0.0
 
 #---------------------------------------------------------------------------------
