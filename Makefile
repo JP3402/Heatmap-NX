@@ -44,7 +44,7 @@ DATA		:=	data
 INCLUDES	:=	include
 #ROMFS	:=	romfs
 
-APP_TITLE	:=	Wi-Fi Heatmap
+APP_TITLE	:=	Heatmap-NX
 APP_AUTHOR	:=	JP3402
 APP_VERSION	:=	1.0.0
 
